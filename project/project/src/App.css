@@ -1,0 +1,95 @@
+.f1{
+  display: flex;
+  flex-direction: column;
+  gap:50px
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ad{
+  height: auto;
+  width: 80%;
+  background-color: black;
+  color: rgb(255, 255, 255);
+}
+section {
+  padding: 3rem 2rem;
+}
+.d1{
+  padding: 0rem 2rem;
+}
+input{
+  width:80%;
+}
+.h1{
+  background-color: aqua;
+  color: black;
+  padding: 20px;
+}
+.btn{
+  width: 100px;
+  color:black;
+  background-color: aqua;
+}
+.btn:hover{
+  color: aqua;
+  background-color: black;
+  box-shadow: .2rem .2rem .5rem aqua;
+}
+.d2{
+  display: flex;
+  justify-content: center;
+}
+body{
+  background-color: black;
+  color: rgb(255, 255, 255);
+}
+.na{
+  display: flex;
+  gap:500px;
+}
+input{
+  background-color:black;
+  color: rgb(255, 255, 255);
+}
+.bt{
+  color: aqua;
+  background-color: black;
+}
+.bt:hover{
+  color:black;
+  background-color: aqua;
+  box-shadow: .2rem .2rem .5rem black;
+}
+.fox{
+  width: 100px;
+}
+nav{
+  display: flex;
+  gap: 10px;
+  height: 20px;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: flex-start;
+}
+.s1{
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+.d2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.s4{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.t1{
+    width: 100%;
+}
